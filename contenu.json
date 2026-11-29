@@ -1,0 +1,1099 @@
+{
+ "titre": "Ta doudoune ne chauffe pas",
+ "chapo": "Une doudoune ne produit aucune chaleur : elle garde la tienne, dans de l'air immobile. Ce cours démonte ce qu'il y a dedans (duvet, synthétique, laine), apprend à lire une étiquette (fill power, 90/10, deniers, RDS), explique pourquoi un « -30 °C » ne veut rien dire, et donne des repères de prix de 80 € à 1 600 €.",
+ "meta": "Cours · Vestes et matières · 55 min",
+ "hook": "50 € ou 500 € : l'air ne coûte pas ça. Voici ce que tu paies vraiment dans une doudoune.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "Un duvet de très près : un flocon aéré de filaments fins, avec quelques filaments plus longs et bruns. Photo : Yoky, CC BY-SA 4.0"
+ },
+ "chapitres": [
+  {
+   "titre": "Chaleur",
+   "accroche": "Une doudoune ne produit aucune chaleur. Elle garde la tienne, dans de l'air qui ne bouge pas.",
+   "photo": {
+    "src": "thermo.jpg",
+    "cap": "Une image de caméra thermique : le corps (en jaune, échelle jusqu'à 37 °C) est bien plus chaud que le décor (en violet, vers 24 °C). Photo : Emilian Robert Vicol, CC0"
+   },
+   "chiffre": {
+    "v": "24 fois",
+    "t": "c'est de combien l'eau conduit mieux la chaleur que l'air immobile : 0,59 contre 0,025 W/m·K."
+   },
+   "paras": [
+    "Ton corps fabrique de la chaleur en permanence, même quand tu es assis sur un canapé. Une doudoune n'en ajoute pas : elle ralentit la fuite, un peu comme une couette sur un lit. Tout le secret tient dans un mot, l'air, que le duvet, le synthétique ou la laine retiennent en place. De l'air immobile conduit très mal la chaleur, environ 24 fois moins que l'eau (0,025 contre 0,59 W/m·K), et c'est ce que tu emprisonnes dans ta veste.",
+    "La chaleur quitte ton corps de trois façons : par contact avec ce qui est froid (conduction), par l'air qui circule autour de toi (convection) et par rayonnement, comme un radiateur. Un bon isolant ralentit les trois : il emprisonne de l'air, il empêche le vent d'emporter la couche tiède et il garde la chaleur près de la peau. Si le vent passe librement à travers le tissu, l'air chaud part avec lui. Si l'eau remplace l'air, l'isolation s'effondre : un duvet mouillé isole mal, parce que ses flocons collent et chassent l'air.",
+    "Les spécialistes mesurent l'isolation d'un vêtement en clo : 1 clo, c'est ce qu'il faut à une personne assise, au repos, pour être à l'aise dans une pièce à 21 °C. Un tableau de référence repris par Wikipedia donne 2,7 clo pour un vêtement léger en duvet, 6,8 pour un moyen et 11 pour une grosse parka. Plus la veste garde d'air gonflé, ce qu'on appelle le loft, plus le chiffre monte. Écrase-la, par exemple sous une bretelle de sac, et l'air sort : l'isolation baisse avec lui.",
+    "Reste la question que tout le monde pose : jusqu'à quelle température ? Il n'existe aucune norme de température pour les doudounes. La norme qui note un « confort » et une « limite » en degrés existe pour les sacs de couchage (EN 13537, devenue ISO 23537), pas pour les vestes. Un « -30 °C » écrit sur une doudoune est donc un chiffre de marque, que personne ne contrôle pour toi, et chez Decathlon l'écart entre « en activité » et « à l'arrêt » atteint déjà 10 °C.",
+    "Les marques qui donnent un chiffre ne mesurent pas la même chose. Decathlon décrit son protocole : un mannequin en chambre thermique, avec un t-shirt synthétique et une polaire légère, qui marche dans un vent simulé de 5 km/h, d'où -5 °C en activité et +5 °C à l'arrêt. Canada Goose classe ses parkas de TEI 1 à TEI 5, avec des plages qui se chevauchent (le TEI 5 annonce -30 °C et moins). Uniqlo annonce environ -15 °C pour une doudoune sans coutures en France et environ 0 °C pour l'Ultra Light Down au Japon, des valeurs issues de simulations menées par des laboratoires tiers."
+   ],
+   "tableau": {
+    "cols": [
+     "Qui",
+     "Ce que dit la fiche"
+    ],
+    "rows": [
+     [
+      "Decathlon MT100",
+      "-5 °C en activité, +5 °C à l'arrêt"
+     ],
+     [
+      "Canada Goose, TEI 5",
+      "-30 °C et moins"
+     ],
+     [
+      "Uniqlo FR, sans coutures",
+      "environ -15 °C (simulation)"
+     ],
+     [
+      "Uniqlo JP, Ultra Light Down",
+      "environ 0 °C (simulation)"
+     ],
+     [
+      "Sac de couchage",
+      "norme EN 13537 / ISO 23537"
+     ],
+     [
+      "Doudoune",
+      "aucune norme"
+     ]
+    ]
+   },
+   "note": "La norme de température des sacs de couchage a changé de nom : les sources lues ne disent pas clairement si ISO 23537-1:2022 remplace EN 13537, donc je ne tranche pas. La page de Canada Goose ne dit pas que le TEI est « seulement un guide » : c'est ma lecture, qui vient du fait que deux niveaux voisins se recouvrent. Relevés du 30/11/2026.",
+   "citation": "Un « -30 °C » sur une veste est un chiffre de marque, pas une mesure.",
+   "quiz": [
+    {
+     "q": "Qu'est-ce qui isole vraiment dans une doudoune ?",
+     "options": [
+      "Le duvet lui-même",
+      "L'air immobile qu'il piège",
+      "La chaleur que la veste produit"
+     ],
+     "bonne": 1,
+     "ok": "L'air immobile : le duvet n'est que la structure qui le retient.",
+     "ko": "Non : l'isolant, c'est l'air immobile. Le duvet sert à le retenir, et la veste ne produit aucune chaleur."
+    },
+    {
+     "q": "Il existe une norme européenne qui mesure la température de confort d'une doudoune.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : la norme de température concerne les sacs de couchage (EN 13537, puis ISO 23537), pas les vestes.",
+     "ko": "Non, c'est faux : aucune norme de ce type n'existe pour les doudounes. Les chiffres en degrés viennent des marques."
+    },
+    {
+     "q": "Comment s'appelle l'épaisseur d'air qu'une veste garde une fois gonflée ?",
+     "options": [
+      "Le loft",
+      "Le denier",
+      "Le cuin"
+     ],
+     "bonne": 0,
+     "ok": "Le loft : plus la veste est épaisse et gonflée, plus elle piège d'air.",
+     "ko": "Non : c'est le loft. Le denier mesure la finesse d'un fil, le cuin la qualité du duvet."
+    }
+   ]
+  },
+  {
+   "titre": "Duvet",
+   "accroche": "Le duvet est le flocon sans tige que l'oiseau garde sous ses plumes pour avoir chaud. La plume, elle, pique.",
+   "versus": [
+    {
+     "src": "flocon.jpg",
+     "cap": "Un flocon de duvet tenu entre deux doigts : une petite boule de filaments fins, sans tige (le fichier est titré « Hungarian Goose Down »). Photo : Mzperxfl, CC BY-SA 4.0"
+    },
+    {
+     "src": "plume.jpg",
+     "cap": "Une plume : une tige centrale rigide, des barbes plates vers le haut et un bas plus duveteux. Photo : Joao Estevao Andrade de Freitas, domaine public"
+    }
+   ],
+   "chiffre": {
+    "v": "85 à 90 %",
+    "t": "du duvet du monde vient de canards ; le reste vient surtout d'oies (Textile Exchange, rapport 2024)."
+   },
+   "paras": [
+    "Regarde un oiseau d'eau : sous ses grandes plumes, il porte une couche de flocons qui l'isolent. Un flocon de duvet n'a presque pas de tige et ses filaments n'ont pas de crochets, donc il reste mou, aérien, et il retient l'air. Une plume a une tige dure, plate et plus lourde, qui isole peu et peut percer le tissu. Une doudoune « en duvet » contient presque toujours un mélange des deux, et tout l'enjeu est dans les proportions.",
+    "Le duvet se vend en pourcentage : « 90/10 » veut dire 90 % de duvet et 10 % de plumes. Mais en Europe, la norme d'étiquetage (EN 12934) accepte, selon un magazine spécialisé, qu'un « 90/10 » contienne au moins 85 % de duvet, fibres de duvet comprises, et qu'un « 100 % duvet » en contienne au moins 95 %. Aux États-Unis, « 90 % » veut dire au moins 90 % de flocons entiers, fibres exclues. L'écart entre les deux étiquettes tourne autour de 9 %, donc un « 90 » américain et un « 90/10 » européen ne se comparent pas au point près.",
+    "L'oie passe pour la reine, et à pourcentage égal son duvet a en général un meilleur pouvoir gonflant, parce que ses flocons viennent d'oiseaux plus gros et plus âgés. Mais le laboratoire IDFL, une référence du secteur, rappelle qu'un excellent duvet de canard peut être bien meilleur qu'un duvet d'oie médiocre. Le canard a aussi plus souvent des problèmes d'odeur, d'après le même laboratoire. Sa conclusion : teste le duvet au lieu de juger sur l'espèce, d'autant que 85 à 90 % du duvet mondial vient de canards.",
+    "Autre piège : une étiquette « duvet d'oie » peut contenir jusqu'à 30 % de duvet de canard en Europe, alors que la limite est de 10 % aux États-Unis. Et le mot « doudoune » n'a pas de définition légale que j'aie trouvée : une veste ainsi nommée peut être remplie de polyester. Ce qui compte, c'est la ligne « garnissage » ou « rembourrage » de l'étiquette, avec ses pourcentages et le nom de l'espèce. Si elle dit seulement « polyester », il n'y a pas de duvet dedans.",
+    "Exemples relevés le 30/11/2026. L'Ultra Light Down d'Uniqlo France annonce 90 % de duvet et 10 % de plumes. La MT100 à capuche de Decathlon annonce 86 % de duvet de canard gris, 10 % de plumes et 4 % de PET, un polyester. Ces 4 % de fibre synthétique, tu ne les vois que si tu lis toute la ligne de composition : c'est pour ça qu'il faut la lire en entier, sur la fiche comme sur l'étiquette cousue."
+   ],
+   "tableau": {
+    "cols": [
+     "Mot",
+     "Ce que c'est"
+    ],
+    "rows": [
+     [
+      "Duvet",
+      "Flocon sans tige, il piège l'air"
+     ],
+     [
+      "Plume",
+      "Tige dure, isole peu, peut piquer"
+     ],
+     [
+      "Fibre de duvet",
+      "Brins détachés d'un flocon"
+     ],
+     [
+      "« 90/10 » en Europe",
+      "Au moins 85 % de duvet"
+     ],
+     [
+      "« Duvet d'oie » en Europe",
+      "Jusqu'à 30 % de canard"
+     ]
+    ]
+   },
+   "note": "Les seuils de 85 % et de 95 % viennent d'un magazine spécialisé (Expemag) : le texte de la norme EN 12934 est payant et je ne l'ai pas lu. La révision 2025 de la norme existe : vérifie sur l'étiquette que tu as sous les yeux. Le chiffre de 85 à 90 % de canards concerne le duvet vierge mondial en 2023.",
+   "citation": "Lis le pourcentage de duvet, pas le mot « doudoune ».",
+   "quiz": [
+    {
+     "q": "Un « 90/10 » européen contient au minimum…",
+     "options": [
+      "80 % de duvet",
+      "85 % de duvet",
+      "90 % de duvet"
+     ],
+     "bonne": 1,
+     "ok": "85 % au minimum, fibres de duvet comprises, d'après la description de la norme EN 12934.",
+     "ko": "Non : la norme européenne accepte jusqu'à 5 points d'écart, donc au minimum 85 % de duvet pour un « 90/10 »."
+    },
+    {
+     "q": "Une étiquette « duvet d'oie » garantit 100 % d'oie en Europe.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : elle peut légalement contenir jusqu'à 30 % de duvet de canard.",
+     "ko": "Non, c'est faux : en Europe, un « duvet d'oie » peut contenir jusqu'à 30 % de canard."
+    },
+    {
+     "q": "À pourcentage de duvet égal, qu'est-ce qui est vrai ?",
+     "options": [
+      "L'oie est toujours meilleure",
+      "L'oie a en général un meilleur gonflant, mais un excellent canard peut battre une oie médiocre",
+      "Le canard est toujours meilleur"
+     ],
+     "bonne": 1,
+     "ok": "C'est la position de l'IDFL : l'oie a en général un meilleur fill power, sans règle absolue.",
+     "ko": "Non : l'IDFL dit que l'oie a généralement un meilleur gonflant, mais qu'un très bon canard peut battre une oie médiocre."
+    }
+   ]
+  },
+  {
+   "titre": "Gonflant",
+   "accroche": "Le pouvoir gonflant dit la qualité du flocon. Il ne dit pas combien de flocons il y a dans la veste.",
+   "photo": {
+    "src": "labo.jpg",
+    "cap": "Le bâtiment de l'IDFL, le laboratoire qui teste le duvet : l'enseigne « IDFL Institute » est visible au-dessus de la porte. Photo : GraniteCanyonPines, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "13 litres",
+    "t": "c'est le volume que prennent 30 g de duvet 800 : 800 pouces cubes, soit environ 13,1 L (calcul à partir de la méthode IDFB)."
+   },
+   "paras": [
+    "Le pouvoir gonflant, ou fill power, se mesure en laboratoire. On pèse 30 g de duvet, on les place dans un cylindre transparent, on pose un poids dessus et on lit le volume qu'ils occupent. Un duvet 800 occupe 800 pouces cubes (cuin), soit environ 13 litres pour 30 g : un seau d'air dans une poignée de flocons. Plus le chiffre est haut, plus chaque gramme piège d'air, donc plus il isole pour un poids donné.",
+    "Attention : c'est un chiffre de qualité, pas de chaleur totale. C'est comme un gâteau : le fill power est la qualité de la farine, les grammes sont la taille du gâteau. Une veste avec peu de duvet très gonflant peut donc tenir moins chaud qu'une veste bien remplie de duvet moyen. Le calcul simplifié de ce cours, fill power × grammes, donne une idée du volume d'air piégé, mais il ignore le tissu, les coutures et la coupe : c'est un repère, pas une norme.",
+    "Les marques donnent presque toujours le premier chiffre et rarement le second. Decathlon publie les deux sur sa MT100 à capuche : 800 cuin garantis et un poids de garnissage de 78 g en XS, 89 g en M et 123 g en 3XL. Arc'teryx annonce 850 pour sa Cerium, Montbell 1000 pour sa Plasma, Uniqlo 750 pour son Ultra Light Down. Chez Arc'teryx et Montbell, je n'ai pas trouvé le poids du duvet seul : sans lui, tu ne peux pas faire le calcul.",
+    "Deuxième piège : la méthode de mesure. La méthode américaine IDFB conditionne le duvet à la vapeur avant de le mesurer. La méthode européenne EN 12130, révisée en 2018, propose trois conditionnements : vapeur, sèche-linge ou boîte, et le résultat peut être annoncé avec n'importe lequel des trois. Un 800 mesuré au sèche-linge n'est donc pas un 800 mesuré à la vapeur, et l'IDFL écrit qu'il est impossible de convertir l'un en l'autre.",
+    "Sur le web, tu lis « 800 américain = 750 européen ». C'est un ordre de grandeur repris par des marques, et l'IDFL juge les tables de conversion « inexactes et trompeuses ». Même un test bien fait garde une marge de plus ou moins 5 % sur un lot, et l'état du cylindre seul peut décaler le résultat de 8 à 16 points. Uniqlo, lui, précise que son 750 est « mesuré à l'étape de matière première » avec la méthode IDFB, ce qui dit au moins comment lire le chiffre."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste (exemple)",
+     "Fill power × grammes"
+    ],
+    "rows": [
+     [
+      "A : 900 cuin, 30 g",
+      "27 000"
+     ],
+     [
+      "B : 800 cuin, 80 g",
+      "64 000"
+     ],
+     [
+      "C : 600 cuin, 200 g",
+      "120 000"
+     ],
+     [
+      "MT100 taille M : 800, 89 g",
+      "71 200"
+     ]
+    ]
+   },
+   "note": "Les vestes A, B et C sont inventées (elles viennent de l'ancien Lab, inspirées de vraies). Le calcul est un modèle simplifié, pas une norme. Les 13 litres sont calculés : la méthode IDFB rapporte le volume de 30 g, alors que beaucoup de sources parlent d'une once (28,35 g), ce qui change le résultat d'environ 6 %.",
+   "citation": "Le fill power est la qualité de la farine, les grammes sont la taille du gâteau.",
+   "quiz": [
+    {
+     "q": "Laquelle de ces vestes (inventées) est la plus chaude ?",
+     "options": [
+      "A : 900 cuin, 30 g, 330 €",
+      "B : 800 cuin, 80 g, 45 €",
+      "C : 600 cuin, 200 g, 180 €"
+     ],
+     "bonne": 2,
+     "ok": "C : 600 × 200 = 120 000, contre 64 000 pour B et 27 000 pour A. Le prix ne dit rien.",
+     "ko": "Non, c'est la C : 600 × 200 donne 120 000, contre 64 000 (B) et 27 000 (A). Le gonflant le plus haut ne gagne pas."
+    },
+    {
+     "q": "Un duvet 800 mesuré à la vapeur et un 800 mesuré au sèche-linge se valent.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : l'IDFL écrit qu'on ne peut pas convertir une valeur sèche-linge en valeur vapeur.",
+     "ko": "Non, c'est faux : les deux conditionnements donnent des résultats qu'on ne peut pas convertir l'un dans l'autre."
+    },
+    {
+     "q": "Un duvet 800 occupe environ… pour 30 g.",
+     "options": [
+      "1,3 litre",
+      "13 litres",
+      "130 litres"
+     ],
+     "bonne": 1,
+     "ok": "800 pouces cubes font environ 13,1 litres.",
+     "ko": "Non : 800 pouces cubes × 16,4 mL font environ 13 litres."
+    }
+   ]
+  },
+  {
+   "titre": "Cloisons",
+   "accroche": "À chaque couture traversante, il n'y a plus de duvet. Les cloisons servent à éviter ça.",
+   "photo": {
+    "src": "cloisons.jpg",
+    "cap": "Une veste matelassée Patagonia Nano-Puff : les lignes de couture forment une grille, et c'est le long de ces lignes que le tissu du dessus est cousu à celui du dessous. Photo : ajay_suresh, CC BY 2.0"
+   },
+   "chiffre": {
+    "v": "0 g",
+    "t": "de duvet à l'endroit d'une couture traversante : le tissu du dessus y est cousu au tissu du dessous."
+   },
+   "paras": [
+    "Sur la plupart des doudounes, le tissu extérieur est cousu directement au tissu intérieur, en lignes qui forment des carrés ou des bandes. On appelle ça le matelassage traversant (sewn-through). Entre deux lignes, le duvet gonfle comme il veut. Sur la ligne elle-même, il n'y a rien du tout : c'est un pont thermique, un endroit où le froid passe plus facilement.",
+    "Les cloisons (box baffle) règlent le problème avec une troisième bande de tissu, cousue entre l'intérieur et l'extérieur, qui forme de petites boîtes. Le duvet gonfle dans chaque boîte, sans ligne de couture qui traverse la veste de part en part. En général, c'est plus chaud, mais il faut plus de tissu et plus de main-d'œuvre, donc la veste est plus chère et plus lourde. On les trouve surtout sur les vestes de grand froid, là où chaque point froid compte.",
+    "La Nuptse de The North Face date de 1992. La marque la présente comme la première veste à utiliser une construction à cloisons nouvelle, qui limite le déplacement du duvet et augmente la chaleur. Elle dit l'avoir légèrement mise à jour en 1996, et la « 1996 Retro Nuptse » d'aujourd'hui en est la réédition. Je n'ai pas pu vérifier la construction exacte de la version vendue aujourd'hui, et les sources se contredisent même sur la date de la réédition.",
+    "Autre solution : supprimer les trous d'aiguille. Uniqlo thermocolle certaines doudounes au lieu de les coudre, et la fiche de son Ultra Light Down explique que le rembourrage « reste protégé de l'air froid, du vent et de la pluie ». Montbell, sur sa Plasma 1000, décale les cloisons pour réduire les coutures qui font point froid et alléger le tout. Sa fiche prévient aussi que l'anti-fuite de duvet n'y est pas totalement appliqué : la légèreté se paie en fuites possibles.",
+    "Les détails qui coûtent se voient à l'œil : un zip à double curseur, un rabat intérieur derrière le zip, une capuche à cordons réglables, des poignets en bord-côte. Ils comptent au porté, pas sur la fiche de chaleur, et ils expliquent une partie des écarts de prix. Pour le reste, retourne la veste : si tu vois la même couture dedans et dehors, c'est du traversant. Si l'intérieur est lisse ou décalé, il y a probablement des cloisons ou un thermocollage."
+   ],
+   "tableau": {
+    "cols": [
+     "Construction",
+     "À retenir"
+    ],
+    "rows": [
+     [
+      "Traversante",
+      "Simple et courante, froid à chaque couture"
+     ],
+     [
+      "Cloisons",
+      "Duvet réparti, plus de tissu et de travail"
+     ],
+     [
+      "Thermocollée",
+      "Pas de trou d'aiguille, moins de vent et de pluie"
+     ]
+    ]
+   },
+   "note": "Aucune mesure normalisée ne dit combien de chaleur on perd. Un guide d'expédition parle d'environ 30 % de chaleur en plus pour des cloisons (estimation d'un loueur), et une mesure artisanale sur un seul échantillon a trouvé 1,5 fois plus de gonflant avec des chambres deux fois plus larges. Ce sont des ordres de grandeur, pas des références.",
+   "citation": "Retourne la veste : l'intérieur dit comment elle est faite.",
+   "quiz": [
+    {
+     "q": "Quel est l'intrus ?",
+     "options": [
+      "Matelassage traversant",
+      "Cloisons",
+      "Ripstop"
+     ],
+     "bonne": 2,
+     "ok": "Le ripstop est un tissu à grille renforcée, pas une façon de construire le garnissage.",
+     "ko": "Non : l'intrus est le ripstop, un tissu. Matelassage traversant et cloisons sont deux constructions."
+    },
+    {
+     "q": "À l'endroit d'une couture traversante, il y a autant de duvet qu'ailleurs.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le tissu du dessus est cousu au tissu du dessous, il n'y a pas de place pour le duvet.",
+     "ko": "Non, c'est faux : une couture traversante est une ligne sans duvet, donc un point froid."
+    },
+    {
+     "q": "Comment reconnaître des coutures traversantes en regardant l'intérieur ?",
+     "options": [
+      "La même couture dedans et dehors",
+      "Un intérieur lisse",
+      "Une étiquette RDS"
+     ],
+     "bonne": 0,
+     "ok": "Oui : la couture traverse la veste de part en part.",
+     "ko": "Non : un intérieur lisse ou décalé suggère des cloisons ou un thermocollage. La même couture dedans et dehors, c'est du traversant."
+    }
+   ]
+  },
+  {
+   "titre": "Tissu",
+   "accroche": "Le tissu doit faire deux choses : bloquer le vent et garder les flocons à l'intérieur.",
+   "versus": [
+    {
+     "src": "ripstop.jpg",
+     "cap": "Un tissu ripstop de très près : une grille de fils plus épais, en losanges, dans un tissu serré. Photo : Flyout, CC BY-SA 3.0"
+    },
+    {
+     "src": "perle.jpg",
+     "cap": "Des gouttes d'eau qui perlent sur un tissu ciré, sur un sac en toile avec des sangles en cuir : c'est l'effet visuel qu'on cherche avec un traitement déperlant. Photo : David kss7, CC BY 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "7 deniers",
+    "t": "c'est le tissu de la Plasma 1000 de Montbell : 9 000 m de fil pèsent 7 g."
+   },
+   "paras": [
+    "Le denier mesure la finesse d'un fil : c'est la masse en grammes de 9 000 m de fil. Plus il est bas, plus le fil est fin, plus le tissu est léger, et plus il est fragile. La Montbell Plasma 1000 utilise du 7 deniers, la Cerium d'Arc'teryx du 15 deniers à l'extérieur. Sur la fiche d'Uniqlo comme sur celle de Decathlon, le tissu est décrit en « 100 % polyamide » sans le denier : le chiffre qui compte n'est donc pas toujours écrit.",
+    "Un tissu très fin se déchire plus facilement, d'où le ripstop : une grille de fils renforcés, visible à l'œil sur la photo, qui empêche un accroc de s'agrandir. Montbell écrit que son 7 deniers est un nylon ripstop. En ville, on choisit souvent un tissu plus épais, moins léger mais moins craintif. Le compromis est toujours le même : plus c'est fin, plus c'est léger et compact, moins c'est solide.",
+    "Pour retenir le duvet, le tissu est très serré, puis souvent calandré : il passe entre des rouleaux chauffés qui aplatissent les fils et bouchent les petits trous. On parle de tissu downproof quand il retient le duvet. Un tissu downproof est toujours calandré, mais l'inverse n'est pas vrai. Un test simple : souffle contre le tissu, et si l'air passe facilement, le vent et les plumes passeront aussi.",
+    "La plupart des doudounes sont traitées avec un DWR, un traitement qui fait perler l'eau en gouttes au lieu de la laisser s'étaler. Ce n'est pas de l'imperméabilité : une pluie battante finit par traverser, surtout aux coutures. C'est important pour le duvet, qui s'effondre mouillé. Certains fabricants traitent aussi le duvet lui-même (« hydrophobe »), ce qui retarde le tassement sans rendre la veste étanche.",
+    "Depuis le 1er janvier 2026, la loi française interdit les PFAS dans les vêtements neufs, ce qui touche les anciens traitements déperlants fluorés. Les produits fabriqués avant cette date peuvent encore être vendus pendant douze mois, donc tu peux encore croiser les deux générations de vestes. Les traitements sans fluor font perler l'eau, mais tiennent moins bien face aux corps gras comme le sébum ou la crème solaire, selon les guides techniques. Retiens que « déperlant » n'est pas une garantie : c'est un traitement qui s'use et qui se refait."
+   ],
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Tissu extérieur"
+    ],
+    "rows": [
+     [
+      "Montbell Plasma 1000",
+      "7 deniers, nylon ripstop"
+     ],
+     [
+      "Arc'teryx Cerium Hoody",
+      "15 deniers recyclé"
+     ],
+     [
+      "Uniqlo Ultra Light Down",
+      "100 % polyamide, deniers non indiqués"
+     ],
+     [
+      "Decathlon MT100",
+      "100 % polyamide, deniers non indiqués"
+     ]
+    ]
+   },
+   "note": "La page Arc'teryx donne deux doublures qui se contredisent (« 20D downproof » et « 10D x 20D ripstop »). La loi PFAS prévoit des exceptions pour les équipements de protection, et une FAQ du ministère (27/05/2026) semble se contredire sur certains vêtements : vérifie le texte officiel. Le calandrage et le sans-fluor viennent de guides techniques, que je n'ai pas relus à la source.",
+   "citation": "Un tissu fin est léger, pas forcément meilleur.",
+   "quiz": [
+    {
+     "q": "9 000 m de fil pèsent 7 g : c'est…",
+     "options": [
+      "Un 7 deniers",
+      "Un 7 cuin",
+      "Un 7 clo"
+     ],
+     "bonne": 0,
+     "ok": "Un 7 deniers : le denier est la masse en grammes de 9 000 m de fil.",
+     "ko": "Non : c'est un 7 deniers. Le cuin mesure le duvet, le clo l'isolation."
+    },
+    {
+     "q": "Un tissu déperlant (DWR) est imperméable.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le DWR fait perler l'eau, il ne rend pas la veste étanche.",
+     "ko": "Non, c'est faux : le déperlant retarde la pénétration de l'eau, il ne remplace pas une membrane ni des coutures étanches."
+    },
+    {
+     "q": "Quel est l'intrus ?",
+     "options": [
+      "Ripstop",
+      "Calandrage",
+      "Cuin"
+     ],
+     "bonne": 2,
+     "ok": "Le cuin mesure la qualité du duvet, pas le tissu.",
+     "ko": "Non : l'intrus est le cuin, qui mesure le duvet. Ripstop et calandrage concernent le tissu."
+    }
+   ]
+  },
+  {
+   "titre": "Synthé",
+   "accroche": "Le synthétique chauffe moins par gramme que le bon duvet. Son atout, c'est de mieux supporter l'humidité.",
+   "chiffre": {
+    "v": "1,8 fois",
+    "t": "c'est l'avantage d'un duvet 800 sur PrimaLoft Gold en chaleur par poids, dans la table la plus citée (1,68 contre 0,92). Un ordre de grandeur, pas une mesure."
+   },
+   "paras": [
+    "Le synthétique, ce sont des fibres de polyester très fines, assemblées en nappe, qui piègent l'air comme le duvet. PrimaLoft est une marque américaine d'isolants, Coreloft est le nom maison d'Arc'teryx, Climashield Apex une autre nappe de marque. Sur une étiquette, tu lis aussi parfois « ouate » ou simplement « 100 % polyester », sans aucun nom d'isolant. Le premier réflexe est donc de chercher un nom de marque : c'est lui qui permet de retrouver une fiche technique.",
+    "Le synthétique se donne en grammes par mètre carré, pas en cuin. La Cerium d'Arc'teryx utilise du Coreloft 80, soit 80 g/m², aux zones exposées à l'humidité. Plus le grammage monte, plus il y a de matière et d'air piégé, donc plus c'est chaud et plus c'est lourd. Un grammage sans nom d'isolant ne dit presque rien, comme un fill power sans grammes.",
+    "La table la plus citée sur le web donne, en clo par once et par yard carré, 1,68 pour un duvet 800, 0,92 pour PrimaLoft Gold et 0,82 pour Climashield Apex. Son auteur écrit lui-même que ses valeurs viennent de forums et de fiches de producteurs, et qu'elles ne sont pas totalement fiables. Retiens l'ordre de grandeur : à poids égal, le meilleur synthétique chauffe moins qu'un bon duvet. Pour comparer deux vestes, il faudrait leurs grammes réels, que presque aucune marque ne publie.",
+    "L'avantage du synthétique, c'est l'humidité. PrimaLoft écrit que son Gold est conçu pour garder sa chaleur en conditions humides, alors que le duvet mouillé colle en paquets et perd son air. Il n'a pas non plus de question de provenance animale, ni de plumes qui sortent du tissu. En contrepartie, il est plus lourd et plus volumineux à chaleur égale, d'après les tables de la plupart des guides.",
+    "Côté prix, Uniqlo France vend une doudoune PUFFERTECH à 59,90 €, barrée 69,90 €, rembourrée de 80 % de polyester et de 20 % de polyester recyclé. Une ouate sans nom ne donne aucune donnée technique : ni grammage, ni marque d'isolant, ni chaleur par gramme. À toi de la demander, en boutique comme à un vendeur Vinted. Le chapitre « Poids » compare ensuite le synthétique au duvet et à la laine sur le poids, le volume et le prix."
+   ],
+   "tableau": {
+    "cols": [
+     "Isolant",
+     "Chaleur par poids"
+    ],
+    "rows": [
+     [
+      "Duvet 800",
+      "1,68 clo par oz/yd²"
+     ],
+     [
+      "PrimaLoft Gold",
+      "0,92"
+     ],
+     [
+      "Climashield Apex",
+      "0,82"
+     ],
+     [
+      "PrimaLoft Silver",
+      "0,68"
+     ]
+    ]
+   },
+   "note": "La table vient du site Outdoor Crunch, qui compile des forums et des fiches de fabricants et dit lui-même ne pas être totalement fiable. Les chiffres varient d'une source à l'autre (PrimaLoft Black y apparaît à 0,65 et à 0,85). Le « 98 % de chaleur conservée mouillé » qu'on lit partout n'est pas sur la page PrimaLoft que j'ai lue : je ne le reprends pas.",
+   "citation": "Sans nom d'isolant ni grammage, « polyester » ne dit rien.",
+   "quiz": [
+    {
+     "q": "Quand le synthétique prend-il l'avantage sur le duvet ?",
+     "options": [
+      "Quand il est mouillé",
+      "Quand il fait très froid et sec",
+      "Quand il faut le plus léger possible"
+     ],
+     "bonne": 0,
+     "ok": "Mouillé : le duvet colle en paquets, alors que le synthétique est conçu pour garder sa chaleur.",
+     "ko": "Non : l'avantage du synthétique, c'est l'humidité. Sec, le bon duvet reste plus chaud et plus léger."
+    },
+    {
+     "q": "« 100 % polyester » sur une doudoune te dit quelle marque d'isolant est utilisée.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : sans nom ni grammage, tu ne sais rien de la ouate.",
+     "ko": "Non, c'est faux : « 100 % polyester » ne donne ni marque ni grammage."
+    },
+    {
+     "q": "Combien de grammes par mètre carré de Coreloft sur la Cerium d'Arc'teryx ?",
+     "options": [
+      "8",
+      "80",
+      "800"
+     ],
+     "bonne": 1,
+     "ok": "80 g/m² (Coreloft 80), aux zones exposées à l'humidité.",
+     "ko": "Non : la page Arc'teryx annonce Coreloft 80, soit 80 g/m²."
+    }
+   ]
+  },
+  {
+   "titre": "Laine",
+   "accroche": "Chez la chèvre, le duvet et la laine sont deux choses différentes. Et « laine » tout court veut dire mouton.",
+   "versus": [
+    {
+     "src": "chevre-cachemire.jpg",
+     "cap": "Une chèvre cachemire australienne : un manteau court et duveteux, avec quelques mèches plus longues sur la nuque. Photo : Paul Esson, CC BY-SA 2.0"
+    },
+    {
+     "src": "chevre-angora.jpg",
+     "cap": "Une chèvre angora : un seul manteau, long et bouclé. Photo : Tim Green, CC BY 2.0"
+    }
+   ],
+   "chiffre": {
+    "v": "150 g",
+    "t": "de cachemire par chèvre et par an en moyenne, contre 5 à 7,5 kg de mohair pour une chèvre angora."
+   },
+   "paras": [
+    "En Europe, le mot « laine » désigne la fibre de toison de mouton ou d'agneau, rien d'autre. Cachemire, mohair, alpaga ou angora ont leur propre nom, défini par l'animal dans le règlement européen sur les étiquettes textiles. Si tu lis « poil de chèvre » sans précision, tu ne sais pas de quelle fibre il s'agit. Cherche « cachemire » ou « mohair » écrits en toutes lettres, comme tu cherches « duvet » sur une doudoune.",
+    "Le cachemire, c'est le duvet de la chèvre : un sous-poil fin qu'elle pousse pour l'hiver, caché sous de gros poils raides, la jarre. On le récolte en peignant l'animal au printemps, puis on l'éjare, c'est-à-dire qu'on sépare le duvet fin des gros poils. Une chèvre en donne en moyenne environ 150 g par an. C'est le même mot que pour l'oiseau, mais pas la même matière : ici c'est un poil, là une plume.",
+    "Le mohair vient d'une autre chèvre, la chèvre angora, qui a un seul manteau long et bouclé. On la tond, et elle donne de 5 à 7,5 kg de mohair par an. La fibre est plus épaisse (de 25 à 45 µm selon Wikipedia) et brillante, parce que ses écailles peu développées renvoient la lumière : le signe qui ne trompe pas, c'est le halo de poils brillants autour du fil. Ne le confonds pas avec l'angora, qui vient du lapin.",
+    "Le micron (µm) mesure le diamètre d'une fibre : plus il est bas, plus la fibre est fine et douce. Le cachemire tourne autour de 14 à 16 µm, le mérinos de 17 à 24, le mohair de 25 à 45, et un cheveu humain de 50 à 100. Aux États-Unis, l'étiquette « cachemire » exige un diamètre moyen de 19 µm au plus. Le règlement européen ne fixe aucun seuil de ce genre, ce qui laisse de la place à des cachemires très inégaux.",
+    "Et la chaleur ? Un pull est chaud quand il piège de l'air, comme une doudoune : l'épaisseur du tricot compte autant que le nom de la fibre. Un pull fin en cachemire peut donc être moins chaud qu'un gros pull en laine, malgré sa réputation. Le slogan « 8 fois plus chaud que la laine » n'a pas de base mesurée que j'aie trouvée. Face à une doudoune, la comparaison se fait sur le poids, le volume rangé et le prix de la matière : c'est le sujet du chapitre « Poids »."
+   ],
+   "tableau": {
+    "cols": [
+     "Fibre",
+     "Diamètre moyen"
+    ],
+    "rows": [
+     [
+      "Cachemire",
+      "14 à 16 µm"
+     ],
+     [
+      "Mérinos",
+      "17 à 24 µm"
+     ],
+     [
+      "Mohair",
+      "25 à 45 µm"
+     ],
+     [
+      "Cheveu humain",
+      "50 à 100 µm"
+     ],
+     [
+      "Jarre (gros poil)",
+      "60 à 100 µm"
+     ]
+    ]
+   },
+   "note": "Les fourchettes varient selon les sources : l'ancien Lab donnait le mohair entre 23 et 40 µm, Wikipedia entre 25 et 45. Les grades A, B, C du cachemire sont des conventions de vendeurs, sans norme. La règle des 19 µm est américaine (Wool Products Labeling Act). Les grades A, B, C viennent d'anciennes fiches de travail que je n'ai pas relues à la source.",
+   "citation": "« Laine » tout court, c'est du mouton. Le reste porte le nom de l'animal.",
+   "quiz": [
+    {
+     "q": "Un pull « 100 % laine » en boutique en Europe. C'est…",
+     "options": [
+      "Du cachemire",
+      "Du mohair",
+      "Du mouton"
+     ],
+     "bonne": 2,
+     "ok": "Du mouton : le règlement européen réserve « laine » à la toison de mouton ou d'agneau.",
+     "ko": "Non : « laine » tout court veut dire mouton. Le cachemire et le mohair sont toujours nommés."
+    },
+    {
+     "q": "Quelle chèvre donne le cachemire ?",
+     "options": [
+      "La chèvre angora",
+      "La chèvre cachemire, par son sous-poil",
+      "Les deux"
+     ],
+     "bonne": 1,
+     "ok": "La chèvre cachemire : le cachemire est son duvet d'hiver, peigné puis éjaré.",
+     "ko": "Non : la chèvre angora donne le mohair. Le cachemire vient du sous-poil de la chèvre cachemire."
+    },
+    {
+     "q": "Le halo de poils brillants autour du fil est la signature du mohair.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai : la brillance et le halo distinguent le mohair.",
+     "ko": "Non, c'est vrai : le halo brillant est le signe qui distingue le mohair."
+    }
+   ]
+  },
+  {
+   "titre": "Poids",
+   "accroche": "À chaleur égale, tout se joue sur trois choses : le poids, le volume une fois rangée et le prix de la matière.",
+   "chiffre": {
+    "v": "130 g",
+    "t": "c'est le poids moyen d'une Plasma 1000 de Montbell, rangée dans un sac de 1,1 L (page japonaise du 30/11/2026)."
+   },
+   "paras": [
+    "Pour voir l'écart, regarde l'extrême. La Montbell Plasma 1000 pèse 130 g en moyenne et se range dans un sac de 10 cm sur 14 cm, soit 1,1 L. Son duvet est annoncé à 1000 de fill power et son tissu à 7 deniers. À côté, la Cerium d'Arc'teryx pèse 338 g, avec du duvet 850, un tissu de 15 deniers et du Coreloft aux zones humides : deux vestes chaudes, deux façons d'arbitrer entre légèreté et robustesse.",
+    "Un haut fill power se paie au rangement. À chaleur égale, un duvet très gonflant demande moins de grammes, donc la veste est plus légère et se range plus petit. C'est pour ça qu'on le cherche en rando ou en voyage, là où chaque gramme se porte. Le synthétique, plus lourd et plus volumineux à chaleur égale, rattrape ce retard quand il pleut.",
+    "Le prix de la matière brute raconte une autre histoire. Le 17 novembre 2026, le duvet de canard blanc 90 % valait 511,92 yuans le kilo sur le marché de gros chinois, soit environ 70 €, et le duvet d'oie 913,24 yuans, soit environ 125 €. La laine mérinos de 19 µm se négociait autour de 14 € le kilo propre, selon l'indicateur de l'AWI lu le 30 novembre. Ce sont des prix de matière brute, avant lavage, tri, filature ou certification.",
+    "Combien de duvet dans une veste ? Une MT100 à capuche en taille M en contient 89 g. À environ 70 € le kilo, ça fait environ 6 € de matière. C'est une estimation : la formule est grammes × prix au kilo, sur un prix de gros chinois. Un duvet certifié, lavé et trié en Europe coûte plus cher : je n'ai pas de chiffre fiable pour ça.",
+    "Ce que le cours retient du duel entre les trois matières. Le duvet gagne sur la chaleur par gramme et sur la taille une fois rangé. Le synthétique tient mieux l'humidité et n'a pas d'origine animale. La laine joue sur un autre terrain : on la porte dessous ou à la place d'une veste, pas pour sa compressibilité. Aucune des trois ne gagne partout, et c'est pour ça qu'on parle d'arbitrage, pas de meilleure matière."
+   ],
+   "tableau": {
+    "cols": [
+     "Matière brute",
+     "Prix au kilo"
+    ],
+    "rows": [
+     [
+      "Duvet de canard 90 %",
+      "environ 70 € (17/11/2026)"
+     ],
+     [
+      "Duvet d'oie 90 %",
+      "environ 125 € (17/11/2026)"
+     ],
+     [
+      "Mérinos 19 µm, propre",
+      "environ 14 € (30/11/2026)"
+     ],
+     [
+      "Cachemire déjaugé",
+      "de l'ordre de 100 € (2025)"
+     ]
+    ]
+   },
+   "note": "Les prix du duvet sont des cours de gros chinois (plateforme Down Gold Network, cités par la presse), convertis au taux de la BCE du 27/11/2026. Pour le cachemire, je n'ai trouvé aucun cours fiable de 2026 : l'ordre de 100 € vient d'une moyenne 2025 et de fiches de fournisseurs, donc c'est un repère, pas un fait. Aucun prix au kilo fiable trouvé pour le synthétique : je n'en donne pas.",
+   "citation": "À chaleur égale, le duvet pèse le moins et se range le plus petit.",
+   "quiz": [
+    {
+     "q": "Combien pèse en moyenne une Montbell Plasma 1000 ?",
+     "options": [
+      "13 g",
+      "130 g",
+      "1,3 kg"
+     ],
+     "bonne": 1,
+     "ok": "130 g selon la page japonaise de Montbell.",
+     "ko": "Non : 130 g, avec un sac de rangement de 1,1 L."
+    },
+    {
+     "q": "Quelle matière brute coûte le moins cher au kilo ?",
+     "options": [
+      "Le mérinos 19 µm",
+      "Le duvet d'oie",
+      "Le cachemire déjaugé"
+     ],
+     "bonne": 0,
+     "ok": "Le mérinos, autour de 14 € le kilo propre, contre environ 125 € pour le duvet d'oie.",
+     "ko": "Non : le mérinos 19 µm est le moins cher, autour de 14 € le kilo."
+    },
+    {
+     "q": "À quel prix s'attendre pour le duvet d'une MT100 en M (89 g) ?",
+     "options": [
+      "0,60 €",
+      "6 €",
+      "60 €"
+     ],
+     "bonne": 1,
+     "ok": "Environ 6 € : 89 g × 70 € le kilo. C'est une estimation de gros.",
+     "ko": "Non : 89 g à environ 70 € le kilo font environ 6 € de matière."
+    }
+   ]
+  },
+  {
+   "titre": "Histoire",
+   "accroche": "Chaque marque raconte sa première fois. Lis-les comme des histoires, pas comme des preuves.",
+   "versus": [
+    {
+     "src": "k2.jpg",
+     "cap": "Des membres de l'expédition italienne au K2 en 1954, plusieurs en vestes matelassées. Photo : auteur inconnu (membre de l'expédition), domaine public"
+    },
+    {
+     "src": "moncler.jpg",
+     "cap": "Une boutique Moncler dans un centre commercial de Zhengzhou, en Chine, en 2021. Photo : Windmemories, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "50 000",
+    "t": "combinaisons B-9 en duvet qu'Eddie Bauer aurait fabriquées pendant la guerre, selon Wikipedia."
+   },
+   "paras": [
+    "Eddie Bauer raconte qu'en 1935, il a failli mourir d'hypothermie lors d'une partie de pêche en hiver. Il se met à fabriquer une veste matelassée en duvet, le Skyliner. Un exemplaire de 1936, la première année de production, est conservé par un musée de Seattle. Le brevet américain D119,122 n'est accordé qu'en 1940 et protège le dessin du matelassage : il ne parle même pas du duvet.",
+    "En 1943, l'armée de l'air américaine cherche des vêtements chauds et contacte Bauer, qui fabrique environ 50 000 combinaisons B-9 pendant la guerre. Son équipement en duvet est aussi utilisé sur la première ascension américaine de l'Everest, en 1963. « La première doudoune » est la formule de la marque : le duvet servait déjà aux sacs de couchage, et le matelassage n'était pas nouveau.",
+    "Moncler est fondée en 1952 à Monestier-de-Clermont, un village près de Grenoble dont elle abrège le nom. Ses premiers produits sont des sacs de couchage matelassés, une cape à capuche doublée et des tentes. Les premières doudounes datent de 1954, pour les ouvriers de l'usine. La même année, des vestes matelassées Moncler équipent l'expédition italienne au K2, dont Compagnoni et Lacedelli atteignent le sommet.",
+    "En 1968, Moncler devient fournisseur officiel de l'équipe de France de descente aux Jeux olympiques de Grenoble. En 2003, Remo Ruffini rachète la marque, la transfère à Milan et la repositionne dans le luxe. Elle entre en Bourse à Milan le 16 décembre 2013, à 10,20 € l'action. Aujourd'hui, la marge brute du groupe atteint 78,1 % (2025), un chiffre qu'on retrouve au chapitre « Prix ».",
+    "Canada Goose naît en 1957 sous le nom de Metro Sportswear, fondée par Sam Tick. Son gendre David Reiss y introduit en 1972 une machine de remplissage en duvet, et la société prend le nom Canada Goose en 2000. The North Face lance la Nuptse en 1992. Pour l'Ultra Light Down d'Uniqlo, je n'ai trouvé aucune date de lancement : je n'en donne pas, et pour tes vidéos sur l'hiver, ces repères ne remplacent pas la lecture des sources."
+   ],
+   "tableau": {
+    "cols": [
+     "Année",
+     "Ce qu'on raconte"
+    ],
+    "rows": [
+     [
+      "1935-36",
+      "Eddie Bauer et le Skyliner"
+     ],
+     [
+      "1940",
+      "Brevet de dessin D119,122"
+     ],
+     [
+      "1952",
+      "Naissance de Moncler"
+     ],
+     [
+      "1954",
+      "K2, premières doudounes Moncler"
+     ],
+     [
+      "1957",
+      "Naissance de Canada Goose"
+     ],
+     [
+      "1992",
+      "Première Nuptse"
+     ],
+     [
+      "2003",
+      "Ruffini rachète Moncler"
+     ]
+    ]
+   },
+   "note": "Les « premières » sont des revendications de marques que d'autres sources nuancent : le brevet d'Eddie Bauer ne couvre que le dessin, et les sources divergent sur ce que Moncler a fabriqué en premier (sacs de couchage ou vestes). J'ai suivi l'ordre de Wikipedia. Le récit de l'hypothermie de 1935 vient de la marque et de sources qui la reprennent.",
+   "citation": "Chaque marque raconte sa première fois : lis-les comme des histoires, pas comme des preuves.",
+   "quiz": [
+    {
+     "q": "Moncler est fondée en…",
+     "options": [
+      "1932",
+      "1952",
+      "1972"
+     ],
+     "bonne": 1,
+     "ok": "En 1952, à Monestier-de-Clermont, près de Grenoble.",
+     "ko": "Non : Moncler est fondée en 1952, dans un village près de Grenoble."
+    },
+    {
+     "q": "Que protège le brevet de 1940 d'Eddie Bauer ?",
+     "options": [
+      "Le duvet d'oie",
+      "Le dessin du matelassage",
+      "Le zip"
+     ],
+     "bonne": 1,
+     "ok": "Le dessin du matelassage : le brevet ne mentionne pas le duvet.",
+     "ko": "Non : le brevet D119,122 protège le dessin du matelassage, pas le duvet."
+    },
+    {
+     "q": "Moncler a commencé par vendre des doudounes de luxe.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : ses premiers produits sont des sacs de couchage, une cape et des tentes.",
+     "ko": "Non, c'est faux : au départ, Moncler fabrique des sacs de couchage, une cape et des tentes, pas du luxe."
+    }
+   ]
+  },
+  {
+   "titre": "Éthique",
+   "accroche": "Le duvet est surtout un sous-produit de la viande, et personne ne sait quelle part vient d'un oiseau plumé vivant.",
+   "photo": {
+    "src": "eider.jpg",
+    "cap": "Un parka d'homme en plumes d'eider des îles Belcher (baie d'Hudson), vers 1914, exposé au Royal Ontario Museum. Photo : Daderot, CC0"
+   },
+   "chiffre": {
+    "v": "3,3 %",
+    "t": "du duvet vierge mondial était certifié RDS en 2023 : 20 639 tonnes sur 626 932 (Textile Exchange)."
+   },
+   "paras": [
+    "Le monde produit environ 627 000 tonnes de duvet vierge par an (2023), dont 85 à 90 % vient de canards. Le duvet est surtout un sous-produit de l'élevage pour la viande : c'est ce que dit l'industrie elle-même. La Chine fournit 89 % du duvet certifié RDS, et le duvet recyclé ne pèse que 6 000 tonnes, soit 1 % du total, selon le même rapport de Textile Exchange. Sur la photo, un parka en plumes d'eider conservé dans un musée canadien rappelle que se couvrir de plumes d'oiseaux d'eau ne date pas des marques.",
+    "Le plumage à vif consiste à arracher le duvet sur un oiseau vivant. Les normes RDS et Downpass l'interdisent. En novembre 2022, l'ONG Four Paws a visité 35 fermes en Pologne : presque la moitié arrachait du duvet sur des oies vivantes, surtout dans des fermes de reproducteurs. Quelle part du duvet mondial est concernée ? Les estimations vont de moins de 1 % à 50-80 %, donc personne ne sait.",
+    "Le label le plus répandu est le RDS (Responsible Down Standard) : pas de plumage à vif, pas de gavage. Il ne couvrait que 3,3 % du duvet vierge en 2023. Mountain Equipment propose le Down Codex : un code sur la veste, à saisir sur son site, qui montre l'origine du duvet, l'audit et les résultats de test du lot. Decathlon affiche un numéro de certificat sur sa MT100, Arc'teryx le sien sur sa Cerium.",
+    "Un label ne dit pas tout. Four Paws rappelle que les fermes de reproducteurs sont souvent hors du périmètre des produits certifiés. Les règles du RDS sur ces fermes ont évolué, et les sources que j'ai lues se contredisent sur leur caractère obligatoire. Retiens que le label dit ce qu'il contrôle, et qu'il ne contrôle pas tout.",
+    "Le 3 novembre 2014, après un reportage de la télévision italienne sur des oies plumées, l'action Moncler recule de 4,88 % à 10,52 €. Côté triche : en novembre 2024, la presse chinoise a révélé des vestes remplies de fibres de plumes à la place du duvet, pour environ moitié moins cher. La police de Huzhou a saisi plus de 70 000 vestes dont les étiquettes annonçaient 70 % de duvet, alors que l'analyse n'en trouvait pratiquement pas. Seul un test de laboratoire comme ceux de l'IDFL fait preuve."
+   ],
+   "tableau": {
+    "cols": [
+     "Outil",
+     "Ce qu'il montre"
+    ],
+    "rows": [
+     [
+      "RDS",
+      "Ni plumage à vif ni gavage, chaîne auditée"
+     ],
+     [
+      "Down Codex",
+      "Origine, audit et fill power du lot"
+     ],
+     [
+      "Numéro de certificat",
+      "Affiché par Decathlon, Arc'teryx"
+     ],
+     [
+      "Test IDFL",
+      "Composition, espèce, fill power, fuite"
+     ]
+    ]
+   },
+   "note": "Quelques éléments viennent d'anciennes fiches de travail que je n'ai pas pu relire à la source : l'avis de l'EFSA (2010) selon lequel la récolte à la mue peut se faire sans douleur si elle est bien faite mais que l'arrachage ne peut être exclu, le Global TDS de Patagonia, présenté comme plus strict que le RDS, et le chiffre de 98 à 99 % de duvet issu de la viande. Je ne m'appuie pas dessus pour affirmer quoi que ce soit.",
+   "citation": "« Personne ne sait » est une réponse honnête.",
+   "quiz": [
+    {
+     "q": "Quelle part du duvet vierge mondial était certifiée RDS en 2023 ?",
+     "options": [
+      "3,3 %",
+      "33 %",
+      "60 %"
+     ],
+     "bonne": 0,
+     "ok": "3,3 % : 20 639 tonnes sur 626 932, selon Textile Exchange.",
+     "ko": "Non : seulement 3,3 % du duvet vierge mondial était certifié RDS en 2023."
+    },
+    {
+     "q": "On sait précisément quelle part du duvet mondial est plumée à vif.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : les estimations vont de moins de 1 % à 50-80 %.",
+     "ko": "Non, c'est faux : personne ne le sait, et les estimations varient énormément."
+    },
+    {
+     "q": "À quoi sert le Down Codex de Mountain Equipment ?",
+     "options": [
+      "À tracer le duvet de ta veste avec un code",
+      "À mesurer le fill power en boutique",
+      "À laver ta doudoune"
+     ],
+     "bonne": 0,
+     "ok": "À tracer : le code mène à l'origine du duvet, à l'audit et aux tests du lot.",
+     "ko": "Non : le Down Codex est un système de traçabilité, avec un code à saisir sur le site de la marque."
+    }
+   ]
+  },
+  {
+   "titre": "Lavage",
+   "accroche": "Une doudoune se lave, et elle se range gonflée, pas écrasée. Mais lis d'abord son étiquette.",
+   "photo": {
+    "src": "balles.jpg",
+    "cap": "Des balles de tennis propres : on en glisse une ou deux dans le sèche-linge pour casser les paquets de duvet. Photo : Atomic Taco, CC BY-SA 2.0"
+   },
+   "chiffre": {
+    "v": "1 à 2 balles",
+    "t": "de tennis propres dans le sèche-linge pour casser les paquets de duvet (conseil de Nikwax)."
+   },
+   "paras": [
+    "Avant tout, lis l'étiquette d'entretien. Uniqlo France indique, pour toutes les doudounes que j'ai relevées le 30/11/2026, un lavage à la main, pas de nettoyage à sec et pas de séchage en machine. Les marques d'outdoor expliquent au contraire comment laver en machine et sécher au sèche-linge. Les deux conseils se contredisent : suis celui de ta veste.",
+    "Pour une veste qui accepte la machine, prends un nettoyant spécial duvet, comme Nikwax Down Wash, plutôt qu'une lessive classique qui enlève les huiles naturelles du duvet. Ne mets pas trop de produit : le savon qui reste empêche le duvet de regonfler. Patagonia conseille une machine à chargement frontal, et Nikwax un rinçage suivi de deux essorages. Évite le bac à agitateur central.",
+    "Le séchage est la partie longue. Mets la veste au sèche-linge à basse température avec une ou deux balles de tennis propres : elles cassent les paquets. Patagonia prévient que les sèche-linge de laverie sont souvent très chauds, même en réglage doux. Le duvet paraît sec bien avant de l'être : continue jusqu'à ce qu'il n'y ait plus de paquets.",
+    "Range la veste gonflée. Nikwax dit non aux sacs de compression serrés, et Patagonia déconseille de stocker un vêtement en duvet compressé, surtout mouillé. Decathlon indique de la stocker sur un cintre, au sec, et pas pliée dans sa poche. Pour un accroc, Decathlon propose dans certains ateliers un patch thermocollant.",
+    "Le traitement déperlant s'use avec la saleté et le temps. Une goutte d'eau qui perle montre qu'il tient ; si elle s'étale, il est usé. Nikwax propose un second cycle avec un produit d'imperméabilisation avant le séchage. Montbell vend un nettoyant spécial duvet de 300 mL à 1 430 yens TTC : au Japon, tu peux en prendre en magasin."
+   ],
+   "etapes": [
+    {
+     "titre": "L'étiquette",
+     "texte": "Lis les consignes avant tout. Lavage à la main ou en machine, séchage en machine permis ou non : suis ce que la marque écrit."
+    },
+    {
+     "titre": "Le produit",
+     "texte": "Un nettoyant spécial duvet, pas de lessive classique, pas d'excès de produit : le savon qui reste empêche le regonflement."
+    },
+    {
+     "titre": "La machine",
+     "texte": "Chargement frontal si possible, eau froide si l'étiquette ne dit rien, un rinçage puis deux essorages."
+    },
+    {
+     "titre": "Le séchage",
+     "texte": "Sèche-linge à basse température avec une ou deux balles de tennis propres, jusqu'à disparition des paquets. Le duvet paraît sec avant de l'être."
+    },
+    {
+     "titre": "Le rangement",
+     "texte": "Sur un cintre, au sec, gonflée. Jamais dans un sac de compression serré, surtout si elle est humide."
+    }
+   ],
+   "note": "Ce chapitre ne remplace pas l'étiquette. Les durées de séchage (« 1 à 3 heures ») qu'on lit partout ne viennent d'aucune des pages que j'ai lues : Nikwax écrit seulement que ce n'est pas un séchage court. Le geste de repousser une plume par l'intérieur, plutôt que de la tirer, est un conseil de terrain que je n'ai pas retrouvé dans les pages des marques.",
+   "citation": "Le duvet paraît sec bien avant de l'être.",
+   "quiz": [
+    {
+     "q": "Pourquoi des balles de tennis au sèche-linge ?",
+     "options": [
+      "Pour casser les paquets de duvet",
+      "Pour réchauffer plus vite",
+      "Pour faire briller le tissu"
+     ],
+     "bonne": 0,
+     "ok": "Pour casser les paquets de duvet qui se forment pendant le séchage.",
+     "ko": "Non : les balles servent à casser les paquets de duvet."
+    },
+    {
+     "q": "Toutes les doudounes se sèchent au sèche-linge.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : les fiches d'Uniqlo France, par exemple, indiquent « ne convient pas au séchage en machine ».",
+     "ko": "Non, c'est faux : l'étiquette peut interdire le séchage en machine. Suis la tienne."
+    },
+    {
+     "q": "Comment ranger une doudoune ?",
+     "options": [
+      "Dans son sac de compression",
+      "Sur un cintre, au sec",
+      "Pliée serrée dans un tiroir"
+     ],
+     "bonne": 1,
+     "ok": "Sur un cintre, au sec, comme l'indique Decathlon.",
+     "ko": "Non : un duvet comprimé longtemps regonfle mal. Le cintre, au sec, est le bon geste."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes de moins d'une minute, en boutique ou sur une annonce Vinted.",
+   "photo": {
+    "src": "test.jpg",
+    "cap": "Six vestes d'hiver The North Face sur un portant, toutes avec le logo Gore-Tex sur la manche : en boutique, c'est là que se jouent les cinq gestes. Photo : Adenosine Triphosphate, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "5 gestes",
+    "t": "à faire avant de payer : étiquette, écrasement, contre-jour, intérieur, souffle."
+   },
+   "paras": [
+    "Ces gestes éliminent, ils ne mesurent pas. Aucun n'est un test normalisé : seul un test de laboratoire (l'IDFL teste la composition, l'espèce, le fill power, le poids de garnissage, la propreté et la fuite) fait preuve. Mais ils te disent vite si une veste vaut la peine d'être gardée en main. Le but n'est pas de certifier une matière, c'est d'écarter les annonces et les rayons qui sentent le flou.",
+    "Sur Vinted, tu ne peux pas toucher : demande des photos. L'étiquette de composition lisible, l'intérieur de la veste avec ses coutures, la veste posée à plat pour voir son gonflant. Une annonce sans étiquette lisible est déjà une information. Garde ces photos pour comparer ensuite avec la fiche du fabricant, quand elle existe.",
+    "Au Japon, cherche ダウン (duvet) et フェザー (plumes) sur l'étiquette, avec les pourcentages. Uniqlo Japon écrit « 90 % ダウン, 10 % フェザー » sur la fiche de son Ultra Light Down, et Montbell « 1000フィルパワー・EXダウン » sur sa Plasma 1000. Photographie l'étiquette pour la comparer ensuite avec ce que tu as lu dans ce cours. Un traducteur d'image sur ton téléphone suffit pour les chiffres.",
+    "Après l'achat, pèse la veste et compare à ce que dit la fiche. Un poids très bas peut venir de peu de duvet très gonflant (130 g pour la Plasma 1000). Un poids élevé pour une veste fine peut venir de plumes ou d'une ouate. C'est un indice, pas une preuve, mais il t'aide à reconnaître au fil du temps ce qu'une bonne veste pèse.",
+    "Un numéro de certificat s'affiche sur certaines fiches : Decathlon donne celui de sa MT100, Arc'teryx celui de sa Cerium, et The North Face annonce un duvet d'oie 700 certifié RDS pour la Nuptse. Quand il manque, demande-le. Pour une pièce que tu comptes revendre, noter ces chiffres dès l'achat te fait gagner du temps au moment de rédiger l'annonce."
+   ],
+   "etapes": [
+    {
+     "titre": "L'étiquette",
+     "texte": "Lis la ligne garnissage : pourcentages, espèce, nom d'isolant. Cherche le fill power, les grammes, un label et le mode d'entretien. Sur Vinted : demande la photo de l'étiquette avant tout le reste."
+    },
+    {
+     "titre": "L'écrasement",
+     "texte": "Serre une manche pendant 10 secondes puis lâche. Un bon duvet regonfle vite ; une ouate bon marché ou des fibres restent tassées. Indicatif, pas une mesure du fill power. Sur Vinted : demande une photo de la veste à plat."
+    },
+    {
+     "titre": "Le contre-jour",
+     "texte": "Tends le tissu devant une lampe : un nuage homogène suggère du duvet, des bâtonnets sombres des plumes, une nappe uniforme une ouate. Sur Vinted : demande une photo à contre-jour."
+    },
+    {
+     "titre": "L'intérieur",
+     "texte": "Retourne la veste : même couture dedans et dehors, c'est du traversant. Regarde le zip, le rabat derrière, les cordons. Sur Vinted : demande une photo de l'intérieur."
+    },
+    {
+     "titre": "Le souffle",
+     "texte": "Souffle contre le tissu : si l'air passe facilement, le vent passera aussi. Dépose une goutte d'eau : si elle perle, le déperlant tient. Sur Vinted : demande si la veste a été lavée récemment."
+    }
+   ],
+   "note": "Ces gestes viennent d'une ancienne fiche de tests sur les doudounes, avec ses statuts : le contre-jour est fiable pour la nature du garnissage et indicatif pour le pourcentage, l'écrasement et le souffle sont indicatifs. Je n'ai pas retrouvé ces gestes dans une source externe : ce sont des réflexes de contrôle, pas des essais normalisés.",
+   "citation": "Cinq gestes écartent les mauvaises vestes ; seul un labo prouve.",
+   "quiz": [
+    {
+     "q": "Un test d'écrasement prouve le fill power.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : il donne un indice, pas une mesure.",
+     "ko": "Non, c'est faux : écraser et lâcher donne un indice. Seul un laboratoire mesure le fill power."
+    },
+    {
+     "q": "Quel est l'intrus ?",
+     "options": [
+      "Lire l'étiquette",
+      "Écraser une manche",
+      "Mesurer la température de confort en boutique"
+     ],
+     "bonne": 2,
+     "ok": "On ne peut pas mesurer une température de confort en boutique : aucune norme, aucun matériel.",
+     "ko": "Non : l'intrus est la mesure de température de confort, impossible en boutique. Les deux autres sont des gestes de contrôle."
+    },
+    {
+     "q": "Au Japon, quel mot cherches-tu pour trouver le duvet sur l'étiquette ?",
+     "options": [
+      "ダウン",
+      "綿",
+      "ウール"
+     ],
+     "bonne": 0,
+     "ok": "ダウン (down) : c'est le mot qu'Uniqlo Japon et Montbell utilisent sur leurs fiches.",
+     "ko": "Non : 綿 veut dire coton et ウール laine. Le duvet s'écrit ダウン."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "De 80 € à 1 600 € : voici ce que coûtent les doudounes relevées le 30 novembre, et où va l'argent.",
+   "photo": {
+    "src": "prix.jpg",
+    "cap": "Des pulls et des cardigans suspendus dans la vitrine d'une boutique Uniqlo de Ginza, à Tokyo. Photo : MIKI Yoshihito, CC BY 2.0"
+   },
+   "chiffre": {
+    "v": "78,1 %",
+    "t": "c'est la marge brute de Moncler en 2025 : sur 1 000 €, environ 219 € partent en coût des marchandises vendues (calcul)."
+   },
+   "paras": [
+    "Voici des repères relevés le 30 novembre 2026, en pleine période de Black Friday : ils changent d'un jour à l'autre. Uniqlo France vend l'Ultra Light Down 79,90 €, la doudoune sans coutures 129,90 € (barrée 149,90 €) et une doudoune ultra chaude 229,90 €. Chez Decathlon Pro, la MT100 à capuche affiche 69,99 € TTC, avec 800 cuin garantis.",
+    "Puisque tu achètes au Japon : Uniqlo Japon affiche l'Ultra Light Down à 7 990 ¥ TTC, soit environ 45,70 € au cours de la BCE du 27/11/2026. C'est 43 % de moins qu'en France, avant toute détaxe. Montbell affiche la Plasma 1000 à 27 940 ¥ TTC, soit environ 160 €. Compare toujours l'étiquette avant de conclure : les fiches peuvent différer d'un pays à l'autre.",
+    "Au milieu : la Patagonia Down Sweater à 259,90 €* chez Snowleader, la 1996 Retro Nuptse de The North Face à 349,95 €* chez Zalando (350 € sur les sites de la marque) et la Cerium d'Arc'teryx à 400 € sur le site de la marque. Le luxe bloque les robots : la Moncler Maya à 1 670 €* chez Printemps et la Canada Goose Expedition autour de 1 605 €* chez END. viennent de revendeurs, relevés par moteur de recherche. Le cours Arc'teryx du hub détaille cette marque, le cours Heattech la technologie thermique d'Uniqlo.",
+    "Où va l'argent ? Les marques cotées publient leur marge brute : Moncler 78,1 % en 2025, Canada Goose 69,7 % sur l'exercice clos fin mars 2026. Sur une veste à 1 000 €, il reste donc environ 219 € de coût des marchandises chez Moncler et 303 € chez Canada Goose, logistique comprise. Ce n'est pas le coût de fabrication. Le reste paie les boutiques, la publicité, les salaires et le bénéfice.",
+    "Et le duvet ? Dans une MT100 en M, 89 g à environ 70 € le kilo font environ 6 € de matière, sur un prix de gros chinois du 17/11/2026. C'est une estimation : un duvet certifié, lavé et trié en Europe coûte plus cher. Entre 70 € et 500 €, le duvet n'explique presque rien : le reste, ce sont le tissu, la couture, la marque, la boutique et la marge. Note toujours la date d'un prix, puisque le Black Friday, le cours du duvet et le taux de change bougent."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce (30/11/2026)",
+     "Prix"
+    ],
+    "rows": [
+     [
+      "Uniqlo FR, Ultra Light Down",
+      "79,90 €"
+     ],
+     [
+      "Decathlon MT100 à capuche",
+      "69,99 €"
+     ],
+     [
+      "Uniqlo JP, Ultra Light Down",
+      "7 990 ¥ (environ 45,70 €)"
+     ],
+     [
+      "Patagonia Down Sweater",
+      "259,90 €*"
+     ],
+     [
+      "The North Face Nuptse 1996",
+      "349,95 €*"
+     ],
+     [
+      "Arc'teryx Cerium Hoody",
+      "400 €"
+     ],
+     [
+      "Montbell Plasma 1000",
+      "27 940 ¥ (environ 160 €)"
+     ],
+     [
+      "Moncler Maya",
+      "environ 1 670 €*"
+     ],
+     [
+      "Canada Goose Expedition",
+      "environ 1 605 €*"
+     ]
+    ]
+   },
+   "note": "* Revendeur. Relevés le 30/11/2026, pendant le Black Friday : les prix bougent d'un jour à l'autre. Les prix Moncler et Canada Goose viennent d'extraits de moteur de recherche que je n'ai pas rouverts, car leurs sites bloquent les robots. Les conversions utilisent le cours de la BCE du 27/11/2026. La marge brute n'est pas un coût de fabrication. La détaxe au Japon peut changer de mode : vérifie avant de partir.",
+   "citation": "Un prix raconte une marque ; la composition raconte une veste.",
+   "quiz": [
+    {
+     "q": "Chez Uniqlo France le 30/11/2026, l'Ultra Light Down coûte environ…",
+     "options": [
+      "29,90 €",
+      "79,90 €",
+      "159,90 €"
+     ],
+     "bonne": 1,
+     "ok": "79,90 € sur l'API officielle d'Uniqlo France le 30/11/2026.",
+     "ko": "Non : 79,90 € le 30/11/2026. Au Japon, la même ligne est à 7 990 ¥, soit environ 45,70 €."
+    },
+    {
+     "q": "La marge brute de Moncler en 2025 est de…",
+     "options": [
+      "48 %",
+      "78,1 %",
+      "98 %"
+     ],
+     "bonne": 1,
+     "ok": "78,1 % selon les résultats publiés par Moncler pour 2025.",
+     "ko": "Non : 78,1 % en 2025. Sur 1 000 €, il reste environ 219 € de coût des marchandises."
+    },
+    {
+     "q": "Un prix élevé prouve plus de duvet dans la veste.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : le duvet d'une MT100 en M vaut environ 6 € de matière, et le prix mélange tissu, marque, boutique et marge.",
+     "ko": "Non, c'est faux : le prix ne dit rien du garnissage. Lis la composition et les grammes."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Sources : Textile Exchange (Materials Market Report 2024), IDFL (tolérance du fill power, EN 12130:2018, oie et canard), Wikipedia (fill power, duvet, clo, mohair, cachemire, Moncler, Eddie Bauer, Canada Goose), Expemag (EN 12934), fiches officielles Uniqlo France et Japon, Decathlon Pro, Arc'teryx, Montbell, Canada Goose (TEI), Nikwax, Patagonia, Mountain Equipment (Down Codex), Four Paws, China Daily, ANSA, résultats de Moncler et de Canada Goose, règlement (UE) 1007/2011, BCE, AWI, Outdoor Crunch. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-doudounes/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, créditées sous chaque image.",
+ "credits": []
+}
