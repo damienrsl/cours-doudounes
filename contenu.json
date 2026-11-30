@@ -86,11 +86,11 @@
     {
      "q": "Comment s'appelle l'épaisseur d'air qu'une veste garde une fois gonflée ?",
      "options": [
+      "Le cuin",
       "Le loft",
-      "Le denier",
-      "Le cuin"
+      "Le denier"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le loft : plus la veste est épaisse et gonflée, plus elle piège d'air.",
      "ko": "Non : c'est le loft. Le denier mesure la finesse d'un fil, le cuin la qualité du duvet."
     }
@@ -154,11 +154,11 @@
     {
      "q": "Un « 90/10 » européen contient au minimum…",
      "options": [
+      "90 % de duvet",
       "80 % de duvet",
-      "85 % de duvet",
-      "90 % de duvet"
+      "85 % de duvet"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "85 % au minimum, fibres de duvet comprises, d'après la description de la norme EN 12934.",
      "ko": "Non : la norme européenne accepte jusqu'à 5 points d'écart, donc au minimum 85 % de duvet pour un « 90/10 »."
     },
@@ -175,11 +175,11 @@
     {
      "q": "À pourcentage de duvet égal, qu'est-ce qui est vrai ?",
      "options": [
+      "Le canard est toujours meilleur",
       "L'oie est toujours meilleure",
-      "L'oie a en général un meilleur gonflant, mais un excellent canard peut battre une oie médiocre",
-      "Le canard est toujours meilleur"
+      "L'oie a en général un meilleur gonflant, mais un excellent canard peut battre une oie médiocre"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "C'est la position de l'IDFL : l'oie a en général un meilleur fill power, sans règle absolue.",
      "ko": "Non : l'IDFL dit que l'oie a généralement un meilleur gonflant, mais qu'un très bon canard peut battre une oie médiocre."
     }
@@ -233,11 +233,11 @@
     {
      "q": "Laquelle de ces vestes (inventées) est la plus chaude ?",
      "options": [
-      "A : 900 cuin, 30 g, 330 €",
+      "C : 600 cuin, 200 g, 180 €",
       "B : 800 cuin, 80 g, 45 €",
-      "C : 600 cuin, 200 g, 180 €"
+      "A : 900 cuin, 30 g, 330 €"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "C : 600 × 200 = 120 000, contre 64 000 pour B et 27 000 pour A. Le prix ne dit rien.",
      "ko": "Non, c'est la C : 600 × 200 donne 120 000, contre 64 000 (B) et 27 000 (A). Le gonflant le plus haut ne gagne pas."
     },
@@ -254,11 +254,11 @@
     {
      "q": "Un duvet 800 occupe environ… pour 30 g.",
      "options": [
+      "130 litres",
       "1,3 litre",
-      "13 litres",
-      "130 litres"
+      "13 litres"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "800 pouces cubes font environ 13,1 litres.",
      "ko": "Non : 800 pouces cubes × 16,4 mL font environ 13 litres."
     }
@@ -308,11 +308,11 @@
     {
      "q": "Quel est l'intrus ?",
      "options": [
+      "Ripstop",
       "Matelassage traversant",
-      "Cloisons",
-      "Ripstop"
+      "Cloisons"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le ripstop est un tissu à grille renforcée, pas une façon de construire le garnissage.",
      "ko": "Non : l'intrus est le ripstop, un tissu. Matelassage traversant et cloisons sont deux constructions."
     },
@@ -330,8 +330,8 @@
      "q": "Comment reconnaître des coutures traversantes en regardant l'intérieur ?",
      "options": [
       "La même couture dedans et dehors",
-      "Un intérieur lisse",
-      "Une étiquette RDS"
+      "Une étiquette RDS",
+      "Un intérieur lisse"
      ],
      "bonne": 0,
      "ok": "Oui : la couture traverse la veste de part en part.",
@@ -393,11 +393,11 @@
     {
      "q": "9 000 m de fil pèsent 7 g : c'est…",
      "options": [
-      "Un 7 deniers",
       "Un 7 cuin",
-      "Un 7 clo"
+      "Un 7 clo",
+      "Un 7 deniers"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Un 7 deniers : le denier est la masse en grammes de 9 000 m de fil.",
      "ko": "Non : c'est un 7 deniers. Le cuin mesure le duvet, le clo l'isolation."
     },
@@ -414,11 +414,11 @@
     {
      "q": "Quel est l'intrus ?",
      "options": [
+      "Cuin",
       "Ripstop",
-      "Calandrage",
-      "Cuin"
+      "Calandrage"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le cuin mesure la qualité du duvet, pas le tissu.",
      "ko": "Non : l'intrus est le cuin, qui mesure le duvet. Ripstop et calandrage concernent le tissu."
     }
@@ -468,11 +468,11 @@
     {
      "q": "Quand le synthétique prend-il l'avantage sur le duvet ?",
      "options": [
-      "Quand il est mouillé",
+      "Quand il faut le plus léger possible",
       "Quand il fait très froid et sec",
-      "Quand il faut le plus léger possible"
+      "Quand il est mouillé"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Mouillé : le duvet colle en paquets, alors que le synthétique est conçu pour garder sa chaleur.",
      "ko": "Non : l'avantage du synthétique, c'est l'humidité. Sec, le bon duvet reste plus chaud et plus léger."
     },
@@ -489,9 +489,9 @@
     {
      "q": "Combien de grammes par mètre carré de Coreloft sur la Cerium d'Arc'teryx ?",
      "options": [
-      "8",
+      "800",
       "80",
-      "800"
+      "8"
      ],
      "bonne": 1,
      "ok": "80 g/m² (Coreloft 80), aux zones exposées à l'humidité.",
@@ -557,11 +557,11 @@
     {
      "q": "Un pull « 100 % laine » en boutique en Europe. C'est…",
      "options": [
-      "Du cachemire",
+      "Du mouton",
       "Du mohair",
-      "Du mouton"
+      "Du cachemire"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Du mouton : le règlement européen réserve « laine » à la toison de mouton ou d'agneau.",
      "ko": "Non : « laine » tout court veut dire mouton. Le cachemire et le mohair sont toujours nommés."
     },
@@ -633,32 +633,32 @@
      "q": "Combien pèse en moyenne une Montbell Plasma 1000 ?",
      "options": [
       "13 g",
-      "130 g",
-      "1,3 kg"
+      "1,3 kg",
+      "130 g"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "130 g selon la page japonaise de Montbell.",
      "ko": "Non : 130 g, avec un sac de rangement de 1,1 L."
     },
     {
      "q": "Quelle matière brute coûte le moins cher au kilo ?",
      "options": [
-      "Le mérinos 19 µm",
       "Le duvet d'oie",
+      "Le mérinos 19 µm",
       "Le cachemire déjaugé"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le mérinos, autour de 14 € le kilo propre, contre environ 125 € pour le duvet d'oie.",
      "ko": "Non : le mérinos 19 µm est le moins cher, autour de 14 € le kilo."
     },
     {
      "q": "À quel prix s'attendre pour le duvet d'une MT100 en M (89 g) ?",
      "options": [
+      "60 €",
       "0,60 €",
-      "6 €",
-      "60 €"
+      "6 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Environ 6 € : 89 g × 70 € le kilo. C'est une estimation de gros.",
      "ko": "Non : 89 g à environ 70 € le kilo font environ 6 € de matière."
     }
@@ -730,22 +730,22 @@
     {
      "q": "Moncler est fondée en…",
      "options": [
-      "1932",
       "1952",
+      "1932",
       "1972"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "En 1952, à Monestier-de-Clermont, près de Grenoble.",
      "ko": "Non : Moncler est fondée en 1952, dans un village près de Grenoble."
     },
     {
      "q": "Que protège le brevet de 1940 d'Eddie Bauer ?",
      "options": [
+      "Le zip",
       "Le duvet d'oie",
-      "Le dessin du matelassage",
-      "Le zip"
+      "Le dessin du matelassage"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le dessin du matelassage : le brevet ne mentionne pas le duvet.",
      "ko": "Non : le brevet D119,122 protège le dessin du matelassage, pas le duvet."
     },
@@ -809,11 +809,11 @@
     {
      "q": "Quelle part du duvet vierge mondial était certifiée RDS en 2023 ?",
      "options": [
-      "3,3 %",
       "33 %",
-      "60 %"
+      "60 %",
+      "3,3 %"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "3,3 % : 20 639 tonnes sur 626 932, selon Textile Exchange.",
      "ko": "Non : seulement 3,3 % du duvet vierge mondial était certifié RDS en 2023."
     },
@@ -831,8 +831,8 @@
      "q": "À quoi sert le Down Codex de Mountain Equipment ?",
      "options": [
       "À tracer le duvet de ta veste avec un code",
-      "À mesurer le fill power en boutique",
-      "À laver ta doudoune"
+      "À laver ta doudoune",
+      "À mesurer le fill power en boutique"
      ],
      "bonne": 0,
      "ok": "À tracer : le code mène à l'origine du duvet, à l'audit et aux tests du lot.",
@@ -887,8 +887,8 @@
      "q": "Pourquoi des balles de tennis au sèche-linge ?",
      "options": [
       "Pour casser les paquets de duvet",
-      "Pour réchauffer plus vite",
-      "Pour faire briller le tissu"
+      "Pour faire briller le tissu",
+      "Pour réchauffer plus vite"
      ],
      "bonne": 0,
      "ok": "Pour casser les paquets de duvet qui se forment pendant le séchage.",
@@ -908,10 +908,10 @@
      "q": "Comment ranger une doudoune ?",
      "options": [
       "Dans son sac de compression",
-      "Sur un cintre, au sec",
-      "Pliée serrée dans un tiroir"
+      "Pliée serrée dans un tiroir",
+      "Sur un cintre, au sec"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Sur un cintre, au sec, comme l'indique Decathlon.",
      "ko": "Non : un duvet comprimé longtemps regonfle mal. Le cintre, au sec, est le bon geste."
     }
@@ -984,11 +984,11 @@
     {
      "q": "Au Japon, quel mot cherches-tu pour trouver le duvet sur l'étiquette ?",
      "options": [
-      "ダウン",
+      "ウール",
       "綿",
-      "ウール"
+      "ダウン"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "ダウン (down) : c'est le mot qu'Uniqlo Japon et Montbell utilisent sur leurs fiches.",
      "ko": "Non : 綿 veut dire coton et ウール laine. Le duvet s'écrit ダウン."
     }
@@ -1062,22 +1062,22 @@
     {
      "q": "Chez Uniqlo France le 30/11/2026, l'Ultra Light Down coûte environ…",
      "options": [
-      "29,90 €",
       "79,90 €",
+      "29,90 €",
       "159,90 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "79,90 € sur l'API officielle d'Uniqlo France le 30/11/2026.",
      "ko": "Non : 79,90 € le 30/11/2026. Au Japon, la même ligne est à 7 990 ¥, soit environ 45,70 €."
     },
     {
      "q": "La marge brute de Moncler en 2025 est de…",
      "options": [
-      "48 %",
       "78,1 %",
-      "98 %"
+      "98 %",
+      "48 %"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "78,1 % selon les résultats publiés par Moncler pour 2025.",
      "ko": "Non : 78,1 % en 2025. Sur 1 000 €, il reste environ 219 € de coût des marchandises."
     },
@@ -1095,5 +1095,6 @@
   }
  ],
  "credits_titre": "Sources : Textile Exchange (Materials Market Report 2024), IDFL (tolérance du fill power, EN 12130:2018, oie et canard), Wikipedia (fill power, duvet, clo, mohair, cachemire, Moncler, Eddie Bauer, Canada Goose), Expemag (EN 12934), fiches officielles Uniqlo France et Japon, Decathlon Pro, Arc'teryx, Montbell, Canada Goose (TEI), Nikwax, Patagonia, Mountain Equipment (Down Codex), Four Paws, China Daily, ANSA, résultats de Moncler et de Canada Goose, règlement (UE) 1007/2011, BCE, AWI, Outdoor Crunch. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-doudounes/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, créditées sous chaque image.",
- "credits": []
+ "credits": [],
+ "_melange": true
 }
